@@ -12,14 +12,14 @@ let package = Package(
     )
   ],
   dependencies: [
-    .package(url: "https://github.com/wisebirds/nestads-partner-ios-sdk-core", from: "1.3.0"),
-    .package(url: "https://github.com/moloco/moloco-sdk-ios-spm.git", "4.8.1"..<"4.13.0")
+    .package(url: "https://github.com/wisebirds/nestads-partner-ios-sdk-core", from: "1.4.1"),
+    .package(url: "https://github.com/moloco/moloco-sdk-ios-spm.git", "4.13.0"..<"5.0.0")
   ],
   targets: [
     .binaryTarget(
       name: "NestAdsPartnerMoloco",
-      url: "https://github.com/wisebirds/nestads-partner-ios-sdk-moloco/releases/download/1.1.0/NestAdsPartnerMoloco.xcframework.zip",
-      checksum: "76dc47d4d28c2d47a19f9576518b5af95d9bac037a4f8b186c4e4ee8f69242d2"
+      url: "https://github.com/wisebirds/nestads-partner-ios-sdk-moloco/releases/download/1.2.0/NestAdsPartnerMoloco.xcframework.zip",
+      checksum: "2dfcfd74a13441aed2f0b1009bbb9a2a7ae183ea6c0ac7b247885c63af90e85e"
     ),
     .target(
       name: "NestAdsPartnerMolocoWrapper",
